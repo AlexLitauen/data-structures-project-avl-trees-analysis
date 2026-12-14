@@ -2,7 +2,7 @@
 
 A Python implementation of a self-balancing **AVL Tree** and a standard **Binary Search Tree (BST)**, accompanied by unit tests and empirical benchmarks analyzing worst-case, average-case, and amortized rebalancing behavior.
 
-> **Full Report:** Detailed asymptotic proofs, benchmark tables, and runtime/height plots are available in **[`AVLTree_Report.pdf`](./AVLTree_Report.pdf)**.
+> **Full Report:** Detailed asymptotic proofs, benchmark tables, and runtime/height plots are available in **[`AVLTreeReport.pdf`](./AVLTreeReport_Redacted.pdf)**.
 
 ---
 
@@ -43,11 +43,15 @@ Demonstrates empirically that the $O(1)$ amortized rebalancing bound breaks down
 ## Running Tests & Benchmarks
 
 Run the unit test suite (standard library only):
-    ```bash
-    python student_tester.py
+
+```bash
+python student_tester.py
+```
 
 To run the empirical benchmarks and render the matplotlib plots:
-    ```bash
-    pip install matplotlib
-    python experiments.py
-    python worstcase.py
+
+```bash
+pip install matplotlib
+python experiments.py
+python worstcase.py
+```
